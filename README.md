@@ -1,6 +1,6 @@
 # Portfólio profissional
 
-Portfólio de página única sobre Análise de Dados, Business Intelligence e Desenvolvimento de Soluções Digitais. O HTML contém sete seções e identifica os dados profissionais que ainda precisam de validação editorial.
+Portfólio de página única sobre Análise de Dados, Business Intelligence e Desenvolvimento de Soluções Digitais. O HTML contém sete seções com informações profissionais confirmadas e um catálogo de projetos.
 
 ## Tecnologias
 
@@ -57,4 +57,4 @@ O GitHub Pages utiliza a raiz da branch `main`. Para continuar as edições, atu
 
 ## Estado da interface
 
-O catálogo contém cinco projetos independentes: Dashboard Executivo - ABS, Relatório de Absenteísmo, Análise de Recorrência, Painel de Controle Operacional e Portfólio Profissional. Os filtros usam as categorias Análise de Dados e BI, Desenvolvimento Web, e Python e Automação. O Dashboard Executivo - ABS possui uma demonstração local com dados fictícios e uma captura criada a partir dela. O Painel de Controle Operacional possui repositório, demonstração pública e captura.
+O catálogo reúne oito projetos: Dashboard Executivo - ABS, Relatório de Absenteísmo, Análise de Recorrência, Painel de Controle Operacional, Gestão de Banco de Horas, KYMOV | Organizador Financeiro, Central de Estudos BNB e Portfólio Profissional. Os projetos ABS e Relatório de Absenteísmo são entregas relacionadas da mesma solução. As demonstrações públicas do Dashboard Executivo - ABS e do Painel de Controle Operacional utilizam dados fictícios. Os demais projetos são descritos sem vinculação a dados operacionais ou pessoais. KYMOV é um projeto pessoal e privado, sem link para o código ou a aplicação. Informações não confirmadas, como períodos de experiência, datas de formação e currículo em PDF, foram omitidas.

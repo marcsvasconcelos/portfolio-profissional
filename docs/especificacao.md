@@ -34,7 +34,7 @@ Criar um portfólio profissional de página única para apresentar a atuação e
 
 ## Projetos
 
-Cada projeto deverá ter título, descrição, categoria e status. Os estados previstos são **Concluído** e **Em desenvolvimento**. Links e imagens podem ser incluídos quando houver material público correspondente. As categorias serão definidas a partir do catálogo real.
+Cada projeto deverá ter título, descrição, categoria e status. Os estados distinguem **Concluído**, **Em desenvolvimento**, **Demonstração disponível**, **Versão publicada** e **Projeto desenvolvido**, conforme as evidências disponíveis. Links e imagens podem ser incluídos quando houver material público correspondente. As categorias serão definidas a partir do catálogo real.
 
 O filtro deverá permitir visualizar todos os projetos e selecionar uma categoria com o teclado. A renderização de títulos e descrições deve inserir os valores como texto, e os links devem ser revisados antes de entrar no catálogo.
 

@@ -92,7 +92,7 @@ function makeProjectLink(url, label) {
 function renderProject(project) {
   const card = makeElement("article", "card project-card");
   const hasImage = /^assets\/images\/projects\/[a-z0-9-]+\.png$/.test(project.imageUrl || "") && Boolean(project.imageAlt);
-  const cover = makeElement("div", `project-cover${hasImage ? " has-image" : ""}`, hasImage ? "" : "Imagem do projeto a inserir");
+  const cover = makeElement("div", `project-cover${hasImage ? " has-image" : ""}`, hasImage ? "" : categoryNames[project.category] || "Projeto");
   if (hasImage) {
     const preview = makeElement("img", "");
     preview.src = project.imageUrl;
@@ -108,6 +108,9 @@ function renderProject(project) {
   meta.append(makeElement("span", "project-category", categoryNames[project.category]));
   const statuses = {
     concluido: ["status-complete", "Concluído"],
+    demonstracao: ["status-complete", "Demonstração disponível"],
+    "versao-publicada": ["status-complete", "Versão publicada"],
+    "projeto-desenvolvido": ["status-complete", "Projeto desenvolvido"],
     "em-desenvolvimento": ["status-progress", "Em desenvolvimento"]
   };
   const [statusClass, statusLabel] = statuses[project.status] || ["", "Status a confirmar"];
